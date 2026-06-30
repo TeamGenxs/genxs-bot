@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: genxs-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: TELEGRAM_TOKEN
+        value: 8904449081:AAGnserJhPKdfBZV0lDfn7JVAB3TskO6Vao
+      - key: TU_ID_TELEGRAM
+        value: "8226700584"
